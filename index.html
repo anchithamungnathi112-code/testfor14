@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anniversary Music Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="player-container">
+    <h2>🎵 Our Playlist</h2>
+
+    <div class="carousel">
+      <button id="prev">⟨</button>
+      <div class="carousel-track">
+        <!-- รูปเพลงจะถูกใส่จาก JS -->
+      </div>
+      <button id="next">⟩</button>
+    </div>
+
+    <div class="controls">
+      <button id="play">▶</button>
+      <button id="pause">⏸</button>
+    </div>
+
+    <p id="song-title"></p>
+    <audio id="audio"></audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

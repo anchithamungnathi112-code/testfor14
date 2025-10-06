@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at center, #120024, #000);
+  color: white;
+  text-align: center;
+  overflow: hidden;
+}
+
+.player-container {
+  margin-top: 60px;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.carousel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 20px;
+  overflow: hidden;
+  width: 70%;
+  scroll-behavior: smooth;
+}
+
+.carousel-track img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.carousel-track img.active {
+  transform: scale(1.2);
+  box-shadow: 0 0 30px #ff66cc;
+}
+
+button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.controls {
+  margin-top: 20px;
+}
+
+#song-title {
+  margin-top: 15px;
+  font-size: 1.1rem;
+  opacity: 0.8;
+}
