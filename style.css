@@ -4,11 +4,12 @@ body {
   background: radial-gradient(circle at center, #120024, #000);
   color: white;
   text-align: center;
-  overflow: hidden;
+  overflow-x: hidden;
 }
 
 .player-container {
   margin-top: 60px;
+  padding: 0 20px;
 }
 
 h2 {
@@ -50,6 +51,11 @@ button {
   color: white;
   font-size: 2rem;
   cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.8;
 }
 
 .controls {
@@ -60,4 +66,68 @@ button {
   margin-top: 15px;
   font-size: 1.1rem;
   opacity: 0.8;
+}
+
+/* 💻 Tablet (iPad) */
+@media (max-width: 1024px) {
+  h2 {
+    font-size: 1.8rem;
+  }
+  .carousel-track {
+    width: 80%;
+    gap: 15px;
+  }
+  .carousel-track img {
+    width: 150px;
+    height: 150px;
+  }
+}
+
+/* 📱 Mobile */
+@media (max-width: 768px) {
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .player-container {
+    margin-top: 40px;
+  }
+
+  .carousel-track {
+    width: 90%;
+    gap: 10px;
+  }
+
+  .carousel-track img {
+    width: 120px;
+    height: 120px;
+  }
+
+  button {
+    font-size: 1.5rem;
+  }
+
+  #song-title {
+    font-size: 1rem;
+  }
+}
+
+/* 📱 Extra small phones (เช่น iPhone SE) */
+@media (max-width: 480px) {
+  .carousel-track {
+    width: 95%;
+  }
+
+  .carousel-track img {
+    width: 100px;
+    height: 100px;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+
+  #song-title {
+    font-size: 0.9rem;
+  }
 }
